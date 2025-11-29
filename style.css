@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    width: 100%;
+    height: 100%;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    anchor-name: --my-anchor;
+}
+
+.box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: whitesmoke;
+    font-size: 25px;
+    font-family: sans-serif;
+    font-weight: 600;
+    padding: 20px 60px;
+    border-radius: 10px;
+
+    transition: all 0.3s linear;
+}
+
+.box:hover{
+    anchor-name: --my-anchor;
+}
+
+.anchor{
+    position: absolute;
+    top: anchor(top);
+    left: anchor(left);
+    right: anchor(right);
+    bottom: anchor(bottom);
+    background-color: rgb(50, 50, 50);
+    position-anchor: --my-anchor;
+    border-radius: 10px;
+    z-index: -99;
+}
